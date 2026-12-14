@@ -21,3 +21,5 @@ renders the whole scene and encodes the PNG by hand. No assets, no network,
 same picture every run, in about nine seconds.
 
 MIT licensed.
+
+Entered in the make.fun competition: https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7
